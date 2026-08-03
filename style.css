@@ -1,0 +1,525 @@
+body {
+    background-color: #fdf7e6;
+    font-family: 'Roboto', sans-serif;
+    margin: 0;
+    color: #4a3728;
+}
+
+nav {
+    background: #3e2723;
+    color: #d7ccc8;
+    padding: 15px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-family: 'Playfair Display', serif;
+}
+.brand-container { display: flex; align-items: center; gap: 15px; }
+.brand-container img { height: 40px; }
+.nav-links { display: flex; gap: 25px; font-size: 0.9rem; }
+
+.nav-item { cursor: pointer; position: relative; padding-bottom: 5px; }
+.nav-item::after { content: ''; position: absolute; left: 0; bottom: 0; width: 0; height: 2px; background-color: #d7ccc8; transition: width 0.3s ease; }
+.nav-item:hover::after { width: 100%; }
+
+/* Banner */
+.hero { height: 350px; margin: 20px 30px; border-radius: 15px; position: relative; overflow: hidden; }
+.hero-image { width: 100%; height: 100%; object-fit: cover; }
+.hero-overlay { position: absolute; top: 0; left: 0; right: 0; bottom: 0; background: rgba(0,0,0,0.3); display: flex; align-items: center; justify-content: flex-end; padding-right: 50px; }
+.hero h1 { font-family: 'Playfair Display', serif; font-size: 3rem; font-style: italic; color: white; text-shadow: 2px 2px 4px rgba(0,0,0,0.5); }
+
+/* Sabores (Arriba) */
+.flavors-section { margin: 30px 0; padding: 0 30px; }
+.section-title { text-align: center; font-family: 'Playfair Display', serif; font-size: 2.2rem; font-style: italic; margin-bottom: 30px; color: #4a3728; }
+.flavor-cards-container { display: flex; justify-content: center; gap: 20px; flex-wrap: wrap; }
+.card { background: white; width: 300px; border-radius: 15px; padding: 15px; text-align: center; box-shadow: 0 4px 10px rgba(0,0,0,0.08); overflow: hidden; cursor: pointer; transition: transform 0.3s ease; }
+.card img { width: 100%; height: 160px; object-fit: cover; border-radius: 10px; margin-bottom: 15px; transition: transform 0.4s ease; }
+.card img.zoom { transform: scale(1.1); }
+.card h3 { font-family: 'Playfair Display', serif; margin: 5px 0; font-size: 1.3rem; }
+.card p { font-size: 0.9rem; color: #6d4c41; }
+
+/* MENÚ ESTILIZADO */
+.menu-section {
+    margin: 60px 0;
+    padding: 0 30px;
+}
+.menu-main-title {
+    text-align: center;
+    font-family: 'Playfair Display', serif;
+    font-size: 2.5rem;
+    font-style: italic;
+    color: #4a3728;
+    margin-bottom: 5px;
+    letter-spacing: 2px;
+}
+.menu-subtitle {
+    text-align: center;
+    font-family: 'Playfair Display', serif;
+    font-size: 1.2rem;
+    font-style: italic;
+    color: #c26922;
+    margin-bottom: 40px;
+}
+.menu-container {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+.menu-card {
+    background: white;
+    width: 300px;
+    border-radius: 15px;
+    padding: 15px;
+    text-align: center;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+    overflow: hidden;
+    cursor: pointer;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.menu-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.12);
+}
+.menu-card img {
+    width: 100%;
+    height: 170px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-bottom: 15px;
+    transition: transform 0.4s ease;
+}
+.menu-card:hover img {
+    transform: scale(1.05);
+}
+.menu-card h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.3rem;
+    color: #4a3728;
+    margin: 5px 0 8px 0;
+}
+.menu-card p {
+    font-size: 0.9rem;
+    color: #6d4c41;
+    margin: 0;
+    padding: 0 10px 10px 10px;
+}
+.menu-btn-container {
+    text-align: center;
+    margin-top: 45px;
+}
+.complete-menu-btn {
+    background: transparent;
+    border: 2px solid #5c3a21;
+    color: #5c3a21;
+    padding: 12px 30px;
+    border-radius: 25px;
+    font-family: 'Playfair Display', serif;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+.complete-menu-btn:hover {
+    background: #5c3a21;
+    color: white;
+}
+
+/* SECCIONES INFORMATIVAS NUEVAS */
+.info-section {
+    padding: 50px 30px;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+.info-content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 50px;
+    flex-wrap: wrap;
+}
+.info-content.reverse {
+    flex-direction: row-reverse;
+}
+.info-text {
+    flex: 1;
+    min-width: 300px;
+}
+.info-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 2.3rem;
+    font-style: italic;
+    color: #4a3728;
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+.info-desc {
+    font-size: 1rem;
+    color: #6d4c41;
+    line-height: 1.6;
+    margin-bottom: 25px;
+}
+.info-image-container {
+    flex: 1;
+    min-width: 300px;
+}
+.info-image-container img {
+    width: 100%;
+    height: 320px;
+    object-fit: cover;
+    border-radius: 20px;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+}
+.elegant-btn {
+    background: transparent;
+    border: 2px solid #5c3a21;
+    color: #5c3a21;
+    padding: 10px 25px;
+    border-radius: 20px;
+    font-family: 'Playfair Display', serif;
+    font-size: 0.95rem;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+.elegant-btn:hover {
+    background: #5c3a21;
+    color: white;
+}
+
+/* FOOTER ELEGANTE */
+footer {
+    background-color: #4A2810;
+    color: #fdf7e6;
+    padding: 50px 40px 30px 40px;
+    position: relative;
+    margin-top: 60px;
+}
+.footer-container {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 40px;
+    max-width: 1200px;
+    margin: 0 auto 40px auto;
+}
+.footer-col {
+    flex: 1;
+    min-width: 200px;
+}
+.brand-col {
+    flex: 1.5;
+}
+.footer-brand {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    font-family: 'Playfair Display', serif;
+    font-size: 1.8rem;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+.footer-brand img {
+    height: 45px;
+}
+.social-icons {
+    display: flex;
+    gap: 15px;
+    font-size: 1.2rem;
+    margin-bottom: 20px;
+    color: #fdf7e6;
+}
+.social-icons i {
+    cursor: pointer;
+    transition: opacity 0.3s;
+}
+.social-icons i:hover {
+    opacity: 0.7;
+}
+.footer-phone {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+.footer-phone i {
+    font-size: 1.5rem;
+}
+.phone-label {
+    display: block;
+    font-size: 0.8rem;
+    opacity: 0.8;
+}
+.phone-number {
+    font-size: 1.2rem;
+    font-weight: bold;
+}
+.footer-col h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.2rem;
+    color: #f0a557;
+    margin-bottom: 15px;
+}
+.footer-col ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+.footer-col ul li {
+    font-size: 0.9rem;
+    margin-bottom: 10px;
+    cursor: pointer;
+    opacity: 0.9;
+    transition: opacity 0.3s;
+}
+.footer-col ul li:hover {
+    opacity: 1;
+    text-decoration: underline;
+}
+.footer-bottom {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding-top: 20px;
+    border-top: 1px solid rgba(253, 247, 230, 0.2);
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    font-size: 0.85rem;
+    opacity: 0.8;
+    gap: 15px;
+}
+.footer-bottom-links {
+    display: flex;
+    gap: 25px;
+}
+.footer-bottom-links span {
+    cursor: pointer;
+}
+.footer-bottom-links span:hover {
+    text-decoration: underline;
+}
+.floating-order-btn {
+    position: absolute;
+    right: 40px;
+    top: 50px;
+    background: #f09438;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 25px;
+    font-weight: bold;
+    cursor: pointer;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+    transition: background 0.3s;
+}
+.floating-order-btn:hover {
+    background: #d8812c;
+}
+
+/* =========================================================
+   ESTILOS DE LAS NUEVAS PÁGINAS / APARTADOS ("Ojo, aparcado")
+   ========================================================= */
+.page-apartado {
+    padding: 40px 30px;
+    min-height: 60vh;
+    animation: fadeIn 0.4s ease-in-out;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.apartado-container {
+    max-width: 1000px;
+    margin: 0 auto;
+    background: white;
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 6px 20px rgba(0,0,0,0.08);
+}
+
+.back-btn {
+    background: #5c3a21;
+    color: white;
+    border: none;
+    padding: 8px 18px;
+    border-radius: 20px;
+    cursor: pointer;
+    font-family: 'Roboto', sans-serif;
+    font-size: 0.9rem;
+    margin-bottom: 25px;
+    transition: background 0.3s;
+}
+
+.back-btn:hover {
+    background: #3e2723;
+}
+
+.apartado-header-tag {
+    display: inline-block;
+    background: #f0a557;
+    color: white;
+    padding: 4px 12px;
+    border-radius: 12px;
+    font-size: 0.8rem;
+    font-weight: bold;
+    text-transform: uppercase;
+    margin-bottom: 10px;
+}
+
+.apartado-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 2.2rem;
+    color: #4a3728;
+    margin-top: 0;
+    margin-bottom: 20px;
+}
+
+.apartado-content-grid {
+    display: flex;
+    gap: 30px;
+    align-items: center;
+    flex-wrap: wrap;
+    margin-top: 20px;
+}
+
+.apartado-img {
+    width: 100%;
+    max-width: 380px;
+    height: 260px;
+    object-fit: cover;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.apartado-text-box {
+    flex: 1;
+    min-width: 280px;
+}
+
+.apartado-text-box h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.4rem;
+    color: #4a3728;
+    margin-top: 0;
+}
+
+.apartado-text-box p {
+    font-size: 1rem;
+    color: #6d4c41;
+    line-height: 1.6;
+}
+
+.badge-feature {
+    display: inline-block;
+    margin-top: 15px;
+    background: #fdf7e6;
+    border: 1px solid #f0a557;
+    color: #c26922;
+    padding: 6px 15px;
+    border-radius: 8px;
+    font-weight: 500;
+    font-size: 0.9rem;
+}
+
+/* Rejilla de menú completo en apartado */
+.full-menu-grid-page {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 25px;
+    margin-top: 30px;
+}
+
+.menu-page-card {
+    background: #fdf7e6;
+    border-radius: 15px;
+    padding: 15px;
+    text-align: center;
+    border: 1px solid rgba(92, 58, 33, 0.1);
+    box-shadow: 0 3px 10px rgba(0,0,0,0.03);
+}
+
+.menu-page-card img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-bottom: 12px;
+}
+
+.menu-page-card h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.2rem;
+    color: #4a3728;
+    margin: 5px 0;
+}
+
+.menu-page-card p {
+    font-size: 0.85rem;
+    color: #6d4c41;
+    margin-bottom: 10px;
+}
+
+.price-tag {
+    display: inline-block;
+    background: #5c3a21;
+    color: white;
+    padding: 4px 12px;
+    border-radius: 10px;
+    font-weight: bold;
+    font-size: 0.9rem;
+}
+
+/* Estilo para apartado Ver Más */
+.extended-info-box {
+    font-size: 1.05rem;
+    color: #6d4c41;
+    line-height: 1.7;
+}
+
+.extended-info-box p {
+    margin-bottom: 20px;
+}
+
+.info-highlights {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-top: 30px;
+}
+
+.highlight-item {
+    background: #fdf7e6;
+    padding: 12px 20px;
+    border-radius: 10px;
+    color: #4a3728;
+    font-weight: 500;
+    border-left: 4px solid #f0a557;
+}
+
+/* =========================================================
+   EFECTO ZOOM GLOBAL PARA TODAS LAS IMÁGENES DE LA WEB
+   ========================================================= */
+img {
+    transition: transform 0.5s ease;
+}
+
+/* Contenedores que recortan el zoom para mantener la estética limpia */
+.hero, 
+.card, 
+.menu-card, 
+.info-image-container, 
+.menu-page-card, 
+.apartado-img-wrapper {
+    overflow: hidden;
+}
+
+/* Efecto al pasar el cursor sobre cualquier tarjeta o contenedor de imagen */
+.hero:hover .hero-image,
+.card:hover img,
+.menu-card:hover img,
+.info-image-container:hover img,
+.menu-page-card:hover img,
+.apartado-img-wrapper:hover img {
+    transform: scale(1.08);
+}

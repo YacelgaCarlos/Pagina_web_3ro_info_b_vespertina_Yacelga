@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Dolce Gelato Artesanal</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Roboto:wght@300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <nav>
+        <div class="brand-container">
+            <img src="https://cdn-icons-png.flaticon.com/512/9124/9124278.png" alt="Logo">
+            <span>Dolce Gelato<br>Artesanal</span>
+        </div>
+        <div class="nav-links">
+            <span class="nav-item" onclick="volverAlInicio()">Inicio</span>
+            <span class="nav-item">Servicios</span>
+            <span class="nav-item">Logros</span>
+            <span class="nav-item">Personal</span>
+        </div>
+    </nav>
+
+    <!-- ========================================== -->
+    <!-- VISTA PRINCIPAL (HOME)                     -->
+    <!-- ========================================== -->
+    <div id="main-view">
+        <div class="hero">
+            <img src="principal.png" alt="Helado principal" class="hero-image">
+            <div class="hero-overlay">
+                <h1>El mejor chocolate de la vida</h1>
+            </div>
+        </div>
+
+        <!-- Sabores Especiales -->
+        <section class="flavors-section">
+            <h2 class="section-title">Nuestros Sabores Especiales</h2>
+            <div class="flavor-cards-container">
+                <div class="card" onclick="verApartadoSabor('Fresa Silvestre', 'Sabor refrescante y natural con trozos de fruta seleccionada directamente de huertos locales.', 'fresa.jpg')">
+                    <img src="fresa.png" alt="Helado de Fresa">
+                    <h3>Fresa Silvestre</h3>
+                    <p>Sabor refrescante y natural con trozos de fruta.</p>
+                </div>
+                <div class="card" onclick="verApartadoSabor('Vainilla Clásica', 'Cremosa y aromática, hecha con auténticas vainas naturales importadas y leche artesanal.', 'vainilla.jpg')">
+                    <img src="vainilla.png" alt="Helado de Vainilla">
+                    <h3>Vainilla Clásica</h3>
+                    <p>Cremosa y aromática, hecha con vainas naturales.</p>
+                </div>
+                <div class="card" onclick="verApartadoSabor('Chocolate Supremo', 'Intensidad inigualable y textura aterciopelada con cacao fino de aroma ecuatoriano.', 'chocolate.jpg')">
+                    <img src="chocolate.png" alt="Helado de Chocolate">
+                    <h3>Chocolate Supremo</h3>
+                    <p>Intensidad y textura aterciopelada.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sección Menú Estilizada -->
+        <section class="menu-section">
+            <h2 class="menu-main-title">MENÚ</h2>
+            <p class="menu-subtitle">Buenos por Fuera, Buenos por Dentro</p>
+            
+            <div class="menu-container">
+                <div class="menu-card">
+                    <img src="https://images.unsplash.com/photo-1587314168485-3236d6710814?auto=format&fit=crop&w=500&q=80" alt="Waffle Bogati">
+                    <h3>Waffle Bogati</h3>
+                    <p>Delicioso waffle crujiente con fresas y crema chantilly.</p>
+                </div>
+                <div class="menu-card">
+                    <img src="banana.webp" alt="Banana">
+                    <h3>Banana Split</h3>
+                    <p>Clásico helado artesanal acompañado de plátano fresco.</p>
+                </div>
+                <div class="menu-card">
+                    <img src="https://images.unsplash.com/photo-1551024709-8f23befc6f87?auto=format&fit=crop&w=500&q=80" alt="Copa Duraznos">
+                    <h3>Copa Duraznos</h3>
+                    <p>Refrescantes copas frutales con un toque tropical.</p>
+                </div>
+            </div>
+
+            <div class="menu-btn-container">
+                <button class="complete-menu-btn" onclick="verApartadoMenuCompleto()">
+                    VER MENÚ COMPLETO <span>&#10095;</span>
+                </button>
+            </div>
+        </section>
+
+        <!-- Conócenos desde Adentro -->
+        <section class="info-section">
+            <div class="info-content">
+                <div class="info-text">
+                    <h2 class="info-title">CONÓCENOS DESDE<br>ADENTRO</h2>
+                    <p class="info-desc">Somos una empresa ecuatoriana con la misión de hacer felices a las personas a través de productos y servicios de calidad a precios justos.</p>
+                    <button class="elegant-btn" onclick="verApartadoVerMas()">VER MÁS <span>&#10095;</span></button>
+                </div>
+                <div class="info-image-container">
+                    <img src="conocenos.png" alt="Conócenos desde adentro">
+                </div>
+            </div>
+        </section>
+
+        <!-- Nuestra Historia -->
+        <section class="info-section history-section">
+            <div class="info-content reverse">
+                <div class="info-image-container">
+                    <img src="https://images.unsplash.com/photo-1556910103-1c02745aae4d?auto=format&fit=crop&w=800&q=80" alt="Nuestra Historia">
+                </div>
+                <div class="info-text">
+                    <h2 class="section-title" style="margin-bottom: 5px;">Nuestra Historia</h2>
+                    <p class="menu-subtitle" style="margin-bottom: 20px;">Cada paso que damos es por ti</p>
+                    <p class="info-desc">Comenzamos en Riobamba, haciendo helado de leche de coco para amigos. Resulta que mucha gente compartió nuestro sueño de un postre cremoso y sin lácteos. Hoy, estamos presentes en las 3 regiones del Ecuador.</p>
+                    <button class="elegant-btn" style="margin-top: 20px;" onclick="verApartadoHistoria()">Conoce toda nuestra historia</button>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- ========================================== -->
+    <!-- APARTADO 1: VISTA DETALLE DE SABOR         -->
+    <!-- ========================================== -->
+    <div id="view-flavor-detail" class="page-apartado" style="display: none;">
+        <div class="apartado-container">
+            <button class="back-btn" onclick="volverAlInicio()"><i class="fas fa-arrow-left"></i> Volver al Inicio</button>
+            <div class="apartado-header-tag">Ojo, aparcado</div>
+            <h1 id="detail-title" class="apartado-title">Título del Sabor</h1>
+            <div class="apartado-content-grid">
+                <div class="apartado-img-wrapper">
+                    <img id="detail-img" src="" alt="Imagen de sabor" class="apartado-img">
+                </div>
+                <div class="apartado-text-box">
+                    <h3>Sobre esta especialidad</h3>
+                    <p id="detail-desc">Descripción detallada...</p>
+                    <div class="badge-feature">100% Artesanal y Natural</div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ========================================== -->
+    <!-- APARTADO 2: VISTA MENÚ COMPLETO            -->
+    <!-- ========================================== -->
+    <div id="view-full-menu" class="page-apartado" style="display: none;">
+        <div class="apartado-container">
+            <button class="back-btn" onclick="volverAlInicio()"><i class="fas fa-arrow-left"></i> Volver al Inicio</button>
+            <div class="apartado-header-tag">Ojo, aparcado</div>
+            <h1 class="apartado-title">Menú Completo de Delicias</h1>
+            <p class="menu-subtitle">Explora nuestra gran variedad de helados, postres y bebidas exclusivas</p>
+            
+            <div class="full-menu-grid-page">
+                <div class="menu-page-card">
+                    <img src="https://images.unsplash.com/photo-1587314168485-3236d6710814?auto=format&fit=crop&w=500&q=80" alt="Waffle">
+                    <h3>Waffle Bogati Especial</h3>
+                    <p>Crujiente waffle bañado en chocolate belga y fresas.</p>
+                    <span class="price-tag">$4.50</span>
+                </div>
+                <div class="menu-page-card">
+                    <img src="banana.webp" alt="Banana Split">
+                    <h3>Banana Split Supremo</h3>
+                    <p>Tres bolas de helado artesanal con plátano y cerezas.</p>
+                    <span class="price-tag">$5.00</span>
+                </div>
+                <div class="menu-page-card">
+                    <img src="https://images.unsplash.com/photo-1551024709-8f23befc6f87?auto=format&fit=crop&w=500&q=80" alt="Copa">
+                    <h3>Copa de Duraznos Tropical</h3>
+                    <p>Frutas frescas de temporada con crema chantilly.</p>
+                    <span class="price-tag">$3.80</span>
+                </div>
+                <div class="menu-page-card">
+                    <img src="https://images.unsplash.com/photo-1563805042-7684c019e1cb?auto=format&fit=crop&w=500&q=80" alt="Helado copa">
+                    <h3>Brownie con Helado</h3>
+                    <p>Brownie tibio de chocolate acompañado de helado de vainilla.</p>
+                    <span class="price-tag">$4.20</span>
+                </div>
+                <div class="menu-page-card">
+                    <img src="https://images.unsplash.com/photo-1572490122747-3968b75cc699?auto=format&fit=crop&w=500&q=80" alt="Malteada">
+                    <h3>Malteada de Chocolate</h3>
+                    <p>Batido espeso y cremoso con topping de masmelos.</p>
+                    <span class="price-tag">$3.50</span>
+                </div>
+                <div class="menu-page-card">
+                    <img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=500&q=80" alt="Cafe">
+                    <h3>Café Helado Artesanal</h3>
+                    <p>Café frío de altura combinado con una bola de helado.</p>
+                    <span class="price-tag">$3.00</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ========================================== -->
+    <!-- APARTADO 3: VISTA MÁS INFORMACIÓN (VER MÁS)-->
+    <!-- ========================================== -->
+    <div id="view-more-info" class="page-apartado" style="display: none;">
+        <div class="apartado-container">
+            <button class="back-btn" onclick="volverAlInicio()"><i class="fas fa-arrow-left"></i> Volver al Inicio</button>
+            <div class="apartado-header-tag">Ojo, aparcado</div>
+            <h1 class="apartado-title">Conócenos Desde Adentro</h1>
+            <div class="extended-info-box">
+                <p><strong>Nuestra Misión y Compromiso:</strong> En Dolce Gelato Artesanal combinamos la tradición ecuatoriana con procesos modernos de alta repostería. Nos esforzamos día a día para que cada cliente experimente felicidad pura a través de nuestros productos elaborados sin conservantes artificiales.</p>
+                <p><strong>Calidad Garantizada:</strong> Apoyamos directamente a los agricultores locales en Riobamba y otras regiones del país, asegurando que cada fruta, vaina de vainilla y grano de cacao cumpla con la máxima exigencia de calidad antes de llegar a tu mesa.</p>
+                <div class="info-highlights">
+                    <div class="highlight-item"><i class="fas fa-check-circle"></i> Ingredientes 100% Locales</div>
+                    <div class="highlight-item"><i class="fas fa-check-circle"></i> Precios Justos y Accesibles</div>
+                    <div class="highlight-item"><i class="fas fa-check-circle"></i> Presencia en 3 Regiones del Ecuador</div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ========================================== -->
+    <!-- APARTADO 4: VISTA NUESTRA HISTORIA         -->
+    <!-- ========================================== -->
+    <div id="view-history" class="page-apartado" style="display: none;">
+        <div class="apartado-container">
+            <button class="back-btn" onclick="volverAlInicio()"><i class="fas fa-arrow-left"></i> Volver al Inicio</button>
+            <div class="apartado-header-tag">Ojo, aparcado</div>
+            <h1 class="apartado-title">Nuestra Historia Completa</h1>
+            <div class="apartado-content-grid">
+                <div class="apartado-img-wrapper">
+                    <img src="https://images.unsplash.com/photo-1556910103-1c02745aae4d?auto=format&fit=crop&w=800&q=80" alt="Historia" class="apartado-img">
+                </div>
+                <div class="apartado-text-box">
+                    <h3>De un sueño casero a todo el Ecuador</h3>
+                    <p>Todo comenzó en una pequeña cocina en Riobamba, experimentando con bases de leche de coco y frutos endémicos. Lo que empezó como un obsequio para los amigos más cercanos se convirtió rápidamente en una voz a voz imparable.</p>
+                    <p>Hoy en día, cumplimos con la misión de llevar sonrisas y momentos inolvidables a las tres regiones del país, manteniendo intacta nuestra esencia artesanal y el compromiso con los productores locales.</p>
+                    <div class="badge-feature">Tradición y Pasión Ecuatoriana</div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer Elegante -->
+    <footer>
+        <div class="footer-container">
+            <div class="footer-col brand-col">
+                <div class="footer-brand">
+                    <img src="https://cdn-icons-png.flaticon.com/512/9124/9124278.png" alt="Logo">
+                    <span>Bogati</span>
+                </div>
+                <div class="social-icons">
+                    <i class="fab fa-facebook-f"></i>
+                    <i class="fab fa-instagram"></i>
+                    <i class="fab fa-tiktok"></i>
+                    <i class="fab fa-youtube"></i>
+                    <i class="fab fa-x-twitter"></i>
+                    <i class="fab fa-linkedin-in"></i>
+                </div>
+                <div class="footer-phone">
+                    <i class="fas fa-phone-alt"></i>
+                    <div>
+                        <span class="phone-label">Atención al cliente</span>
+                        <span class="phone-number">099 415 0341</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-col">
+                <h3>Nosotros</h3>
+                <ul>
+                    <li>Tiendas</li>
+                    <li>Nuestra Historia</li>
+                    <li>¿Qué ofrecemos?</li>
+                    <li>ODS</li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h3>Productos</h3>
+                <ul>
+                    <li>Heladería</li>
+                    <li>Cafetería</li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h3>Bogati</h3>
+                <ul>
+                    <li>De lado Hablamos</li>
+                    <li>¿Te imaginas tener un BOGATI?</li>
+                    <li>Noticias</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <span>© Bogati Sabor Adictivo S.A.S 2026</span>
+            <div class="footer-bottom-links">
+                <span>Términos y Condiciones</span>
+                <span>Políticas de privacidad</span>
+                <span>Licencias y Asociaciones</span>
+            </div>
+        </div>
+
+        <!-- Botón flotante pedido -->
+        <button class="floating-order-btn">
+            <i class="fas fa-shopping-bag"></i> HAZ TU PEDIDO
+        </button>
+    </footer>
+
+    <script src="scrip.js"></script>
+</body>
+</html>
